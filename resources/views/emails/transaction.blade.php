@@ -21,7 +21,7 @@
                     <!-- Transaction Information -->
                     <tr>
                         <td style="padding: 30px;">
-                            <table role="presentation" style="width: 100%; border-collapse: collapse;">
+                        v    <table role="presentation" style="width: 100%; border-collapse: collapse;">
                                 <tr>
                                     <td style="padding-bottom: 20px;">
                                         <h2 style="margin: 0 0 15px 0; color: #333333; font-size: 18px; font-weight: bold; border-bottom: 2px solid #667eea; padding-bottom: 10px;">Transaction Details</h2>

@@ -42,16 +42,16 @@ class CustomerSeeder extends Seeder
         // ]);
 
         $customer3User = User::factory()->create([
-            'name' => 'Cristino Algodon',
-            'email' => 'cristinoalgodon@gmail.com',
+            'name' => 'Francis Randy Oldenaria',
+            'email' => 'francisasubar@gmail.com',
         ]);
 
         Customer::factory()->create([
             'user_id' => $customer3User->id,
-            'name' => 'Cristino Algodon',
-            'email' => 'cristinoalgodon@gmail.com',
-            'phone' => '09221234567',
-            'address' => 'Cahayag, Tubigon, Bohol, Philippines',
+            'name' => 'Francis Randy Oldenaria',
+            'email' => 'francisasubar@gmail.com',
+            'phone' => '09380577717',
+            'address' => 'Batasan, Tubigon, Bohol, Philippines',
         ]);
 
         // Create additional customers with user accounts
